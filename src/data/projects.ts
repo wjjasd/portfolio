@@ -75,8 +75,8 @@ export const projects: Project[] = [
       org: '유타렉스',
       kpis: [
         { value: '26', label: 'tools' },
-        { value: '166', label: '세션' },
-        { value: '28.6M', label: '토큰 누적' },
+        { value: '84', label: '세션 (30일)' },
+        { value: '4.1B', label: '토큰 (30일)' },
       ],
       highlights: [
         'PERSONA.md 단일 소스 라이브 로드로 재배포 없이 규칙 갱신',
@@ -92,7 +92,7 @@ export const projects: Project[] = [
         { status: 'done', text: 'OWNERS.md 권한 매트릭스 — success / requires_confirmation / denied 3-상태 판정' },
         { status: 'done', text: 'SHA-guarded 쓰기로 409 동시수정 충돌 감지' },
         { status: 'done', text: 'Python 3.13 임베더블 런타임 포함 .mcpb 자립 번들 배포' },
-        { status: 'doing', text: '실사용 운영 중 — 세션 166회 · 누적 토큰 28.6M · 활성일 46/121일' },
+        { status: 'doing', text: '실사용 운영 중 — 최근 30일 세션 84회 · 토큰 4.1B · 활성일 21/30일' },
       ],
       stack: [
         ['서버', 'Python 3.13, MCP (stdio)'],
@@ -107,8 +107,8 @@ export const projects: Project[] = [
       org: 'UTAREX',
       kpis: [
         { value: '26', label: 'tools' },
-        { value: '166', label: 'sessions' },
-        { value: '28.6M', label: 'tokens' },
+        { value: '84', label: 'sessions (30d)' },
+        { value: '4.1B', label: 'tokens (30d)' },
       ],
       highlights: [
         'Single-source PERSONA.md live-loaded every session — rules change without redeploy',
@@ -124,7 +124,7 @@ export const projects: Project[] = [
         { status: 'done', text: 'OWNERS.md permission matrix — success / requires_confirmation / denied decisions' },
         { status: 'done', text: 'SHA-guarded writes detect 409 concurrent-edit conflicts' },
         { status: 'done', text: 'Self-contained .mcpb bundle with an embedded Python 3.13 runtime' },
-        { status: 'doing', text: 'In production use — 166 sessions · 28.6M tokens · active 46 of 121 days' },
+        { status: 'doing', text: 'In production use — last 30 days: 84 sessions · 4.1B tokens · active 21 of 30 days' },
       ],
       stack: [
         ['Server', 'Python 3.13, MCP (stdio)'],
@@ -140,6 +140,7 @@ export const projects: Project[] = [
       { type: 'image', src: '/projects/utarex_brain/gitea_repo.png', alt: { ko: 'Gitea MCP 서버 소스 레포', en: 'Gitea MCP Server Source Repo' } },
       { type: 'image', src: '/projects/utarex_brain/persona_doc.png', alt: { ko: 'PERSONA.md 운영 매뉴얼 문서', en: 'PERSONA.md Operations Manual' } },
       { type: 'image', src: '/projects/utarex_brain/usage_stats.png', alt: { ko: '사용량 통계 (세션·토큰)', en: 'Usage Stats (Sessions/Tokens)' } },
+      { type: 'image', src: '/projects/utarex_brain/model_stats.png', alt: { ko: '모델별 일일 토큰 사용량', en: 'Daily Token Usage by Model' } },
     ],
     links: [],
   },

@@ -39,13 +39,13 @@
 
 ## 정량적 성과
 
-- 실사용 현황(2026-08 기준): 세션 166회, 누적 토큰 28.6M, 활성일 46/121일, 최장 세션 4일 0h20m
-- 근거 자료: `usage_stats.png`
+- 실사용 현황(2026-11 기준 최근 30일): 세션 84회, 토큰 4.1B, 활성일 21/30일, 최장 세션 5일 1h36m, 최장 연속 6일
+- 근거 자료: `usage_stats.png`, `model_stats.png`
 
 ## 미디어
 
 - 시연 영상: `mcp_demo.mp4`
-- 스크린샷: `gitea_repo.png`(소스 레포), `claude_demo.png`(실사용 데모), `persona_doc.png`(운영 매뉴얼 문서), `usage_stats.png`(사용량 통계)
+- 스크린샷: `gitea_repo.png`(소스 레포), `claude_demo.png`(실사용 데모), `persona_doc.png`(운영 매뉴얼 문서), `usage_stats.png`(사용량 통계), `model_stats.png`(모델별 토큰)
 
 ## 링크
 
