@@ -326,10 +326,6 @@
   }
 
   /* Skills — ls skills/* */
-  .legend {
-    font-size: 0.8125rem;
-    color: var(--color-fg-muted);
-  }
   .out > .ls-group + .ls-group {
     margin-top: 1.5rem;
   }

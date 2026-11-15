@@ -63,7 +63,6 @@
   },
   "skills": {
     "title": "Tech Stack",
-    "legend": "<b>Bold</b> = primary at work",
     "core_sr": "primary",
     "cert": "Engineer Information Processing",
     "cert_open": "View certificate",

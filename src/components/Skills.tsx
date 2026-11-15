@@ -1,4 +1,3 @@
-import type { ReactNode } from 'react'
 import { getTranslations } from 'next-intl/server'
 import TerminalSection from '@/components/terminal/TerminalSection'
 import ImageDialog from '@/components/ImageDialog'
@@ -13,9 +12,6 @@ export default async function Skills() {
   return (
     <TerminalSection id="skills" cmd={CMD.skills} title={t('title')}>
       <div className="out">
-        <p className="legend">
-          {t.rich('legend', { b: (chunks: ReactNode) => <b className="text-fg-strong">{chunks}</b> })}
-        </p>
         {skillGroups.map((group) => (
           <div key={group.dir} className="ls-group">
             <h3 className="ls-dir">{group.dir}</h3>
