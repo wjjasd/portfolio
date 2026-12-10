@@ -71,7 +71,7 @@ export default function ProjectModalBody({ slug }: { slug: string }) {
         <>
           <ModalHeading>{t('m_media')}</ModalHeading>
           <ProjectGallery
-            items={project.gallery.map((g) => ({ type: g.type, src: g.src, alt: g.alt[lang] }))}
+            items={project.gallery.map((g) => ({ type: g.type, src: g.src, alt: g.alt[lang], loop: g.loop }))}
             labels={{ prev: t('g_prev'), next: t('g_next') }}
           />
         </>
