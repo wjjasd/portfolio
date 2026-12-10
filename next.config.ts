@@ -8,6 +8,7 @@ const isDev = process.env.NODE_ENV === "development";
 // 외부 출처 근거
 // - GA4 (layout.tsx GA_BOOT): gtag.js 로드 + 수집 요청 (Google 공식 CSP 가이드 기준)
 // - Web3Forms (ContactForm.tsx): 브라우저에서 직접 POST
+// - YouTube (IntroVideo.tsx): 소개 영상 iframe, 클릭 시에만 삽입. 쿠키 없는 youtube-nocookie 도메인
 // Tistory RSS·GitHub GraphQL은 서버 fetch라 CSP 대상 아님. 폰트는 next/font로 self-host
 const GA_SCRIPT = "https://*.googletagmanager.com";
 const GA_CONNECT = "https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://*.google.com";
@@ -21,6 +22,7 @@ const csp = [
   "font-src 'self'",
   `connect-src 'self' https://api.web3forms.com ${GA_CONNECT}`,
   "media-src 'self'",
+  "frame-src https://www.youtube-nocookie.com",
   "object-src 'none'",
   "base-uri 'self'",
   "frame-ancestors 'none'",

@@ -25,6 +25,13 @@
     "story1": "Since building an order-tracking app while waiting tables in 2017, I have been solving real-world problems with software.",
     "story2": "Today I build RK3588-based Android/Linux gateways and carry Modbus, BLE, and Sub-G sensor data all the way to a cloud monitoring platform.",
     "story3": "A working feature isn't the finish line — I own it until it runs reliably in production.",
+    "intro": {
+      "title": "KiJeong Yang — Building and Running Products with Coding Agents",
+      "label": "intro.mp4 · 4:17 (Korean)",
+      "desc": "My background in four minutes. Narrated by a TTS clone of my own voice and assembled with a video generator I built. Korean audio with Korean subtitles.",
+      "play": "Play 4-minute intro video (YouTube)",
+      "youtube": "YouTube"
+    },
     "profile_zoom": "View profile photo",
     "profile_caption": "KiJeong Yang · Product Engineer",
     "close": "Close",

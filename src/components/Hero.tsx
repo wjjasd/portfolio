@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import Image from 'next/image'
 import { getTranslations } from 'next-intl/server'
 import ImageDialog from '@/components/ImageDialog'
+import IntroVideo from '@/components/IntroVideo'
 import Glyph from '@/components/terminal/Glyph'
 import PromptLine from '@/components/terminal/PromptLine'
 import Spinner from '@/components/terminal/Spinner'
@@ -12,6 +13,8 @@ import { experiences, calcTotalMonths } from '@/data/experience'
 
 const FACTS = ['now', 'career', 'proof', 'impact', 'ops', 'cert'] as const
 const STORY = ['story1', 'story2', 'story3'] as const
+/** YouTube 일부공개 "개발자 양기정 소개 — 코딩 에이전트로 만들고 운영하기" (youtube-auto 생성기로 제작) */
+const INTRO_VIDEO_ID = '4wsmv-hLIi0'
 
 const richTags = {
   b: (chunks: ReactNode) => <b>{chunks}</b>,
@@ -98,7 +101,20 @@ export default async function Hero() {
             ))}
           </div>
 
-          <nav className="menu" aria-label={t('menu_label')} {...reveal(FACTS.length + STORY.length)}>
+          <div {...reveal(FACTS.length + STORY.length)}>
+            <IntroVideo
+              videoId={INTRO_VIDEO_ID}
+              title={t('intro.title')}
+              label={t('intro.label')}
+              desc={t('intro.desc')}
+              playLabel={t('intro.play')}
+              closeLabel={t('close')}
+              youtubeLabel={t('intro.youtube')}
+              newTabLabel={t('new_tab')}
+            />
+          </div>
+
+          <nav className="menu" aria-label={t('menu_label')} {...reveal(FACTS.length + STORY.length + 1)}>
             <p className="menu-q">{t('menu_q')}</p>
             <ol>
               {menu.map((item, i) => (
