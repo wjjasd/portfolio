@@ -2,7 +2,7 @@
 
 ## 한 줄 요약
 
-팀 지식베이스(브레인) 구축부터 Claude 연동 MCP 서버(AI 비서 '동수')까지, 사내 AI 전환(AX)을 단독 추진 — 26개 tool, 권한 모델, 자립 번들 배포
+팀 지식베이스(브레인) 구축부터 Claude 연동 MCP 서버(AI 비서 '동수')까지, 사내 AI 전환(AX)을 단독 추진 — 26개 tool, 권한 모델, Claude Team 조직 MCP 배포
 
 ## 기본 정보
 
@@ -26,7 +26,7 @@
 - 페르소나·운영 규칙을 코드에 하드코딩하지 않고 Gitea의 `PERSONA.md` 단일 소스에서 매 세션 라이브 로드하는 구조 설계 → 서버 재배포 없이 규칙 갱신 가능
 - `OWNERS.md` 기반 권한 매트릭스 설계 — 쓰기 요청을 PM/구성원·본인 도메인/공유 파일 기준으로 판정해 success / requires_confirmation / denied 3-상태로 반환
 - SHA-guarded 쓰기(POST=생성, PUT+sha=갱신) 구현으로 409 동시수정 충돌 감지, 조용한 덮어쓰기 방지
-- Python 3.13 임베더블 런타임 + 의존 라이브러리를 모두 포함한 `.mcpb` 자립 번들 패키징 — 대상 PC에 Python 설치 없이 Claude Desktop 폼 입력만으로 설치되도록 배포 파이프라인 구축
+- 배포: 처음에는 Python 3.13 임베더블 런타임 + 의존 라이브러리를 모두 포함한 `.mcpb` 자립 번들로 패키징(대상 PC에 Python 설치 없이 Claude Desktop 폼 입력으로 설치) → 이후 Claude Team의 조직 단위 MCP 배포 기능을 확인하고 그쪽으로 전환
 
 ## 기술 스택
 
@@ -34,7 +34,7 @@
 |------|------|
 | 서버 | Python 3.13, MCP (Model Context Protocol, stdio) |
 | 연동 | Gitea REST API (base64/sha/409 충돌 처리) |
-| 배포 | `.mcpb` 자립 번들 (Python 임베더블 런타임 + pywin32) |
+| 배포 | Claude Team 조직 MCP 배포 (초기: `.mcpb` 자립 번들 — Python 임베더블 런타임 + pywin32) |
 | 클라이언트 | Claude Desktop, Claude Code |
 
 ## 정량적 성과

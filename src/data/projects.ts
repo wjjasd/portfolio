@@ -81,7 +81,7 @@ export const projects: Project[] = [
       highlights: [
         'PERSONA.md 단일 소스 라이브 로드로 재배포 없이 규칙 갱신',
         'OWNERS.md 권한 매트릭스 + SHA-guarded 쓰기로 안전한 협업',
-        '.mcpb 자립 번들로 Python 미설치 PC에도 원클릭 배포',
+        '.mcpb 자립 번들로 시작해 Claude Team 조직 MCP 배포로 전환, 설치 절차 단순화',
       ],
       background:
         '유타렉스 팀의 프로젝트 현황·의사결정·작업 로그가 여기저기 흩어져 있어, 팀원이 매번 문서를 직접 찾아 읽어야 했습니다. 업무에 AI를 실제로 녹이는 AX(AI 전환)를 목표로, 먼저 팀 지식을 한곳에 모으는 사내 브레인(Gitea 지식베이스)을 설계하고, Claude 안에서 대화만으로 이를 조회·기록할 수 있는 MCP 서버를 구축했습니다. 추가 SaaS 없이 Claude Team + Gitea 셀프호스팅만으로 운영합니다.',
@@ -91,13 +91,13 @@ export const projects: Project[] = [
         { status: 'done', text: 'PERSONA.md 단일 소스를 매 세션 라이브 로드 → 재배포 없이 규칙 갱신' },
         { status: 'done', text: 'OWNERS.md 권한 매트릭스 — success / requires_confirmation / denied 3-상태 판정' },
         { status: 'done', text: 'SHA-guarded 쓰기로 409 동시수정 충돌 감지' },
-        { status: 'done', text: 'Python 3.13 임베더블 런타임 포함 .mcpb 자립 번들 배포' },
+        { status: 'done', text: '배포: Python 3.13 임베더블 런타임 포함 .mcpb 자립 번들로 시작 → Claude Team 조직 MCP 배포 기능 확인 후 전환' },
         { status: 'doing', text: '실사용 운영 중 — 최근 30일 세션 84회 · 토큰 4.1B · 활성일 21/30일' },
       ],
       stack: [
         ['서버', 'Python 3.13, MCP (stdio)'],
         ['연동', 'Gitea REST API (base64/sha/409)'],
-        ['배포', '.mcpb 자립 번들'],
+        ['배포', 'Claude Team 조직 MCP 배포 (초기: .mcpb 자립 번들)'],
         ['클라이언트', 'Claude Desktop, Claude Code'],
       ],
     },
@@ -113,7 +113,7 @@ export const projects: Project[] = [
       highlights: [
         'Single-source PERSONA.md live-loaded every session — rules change without redeploy',
         'OWNERS.md permission matrix + SHA-guarded writes for safe collaboration',
-        'Self-contained .mcpb bundle for one-click install on PCs without Python',
+        'Started with a self-contained .mcpb bundle, then switched to Claude Team organization MCP deployment for simpler setup',
       ],
       background:
         "UTAREX's project status, decisions, and work logs were scattered, so teammates had to find and read documents by hand every time. Aiming for AX (AI transformation) that puts AI into everyday work, I first designed an in-house brain (a Gitea knowledge base) to gather team knowledge in one place, then built an MCP server that lets the team look up and update it just by chatting inside Claude. It runs on Claude Team + self-hosted Gitea with no additional SaaS.",
@@ -123,13 +123,13 @@ export const projects: Project[] = [
         { status: 'done', text: 'Single-source PERSONA.md live-loaded every session → rules update without redeploy' },
         { status: 'done', text: 'OWNERS.md permission matrix — success / requires_confirmation / denied decisions' },
         { status: 'done', text: 'SHA-guarded writes detect 409 concurrent-edit conflicts' },
-        { status: 'done', text: 'Self-contained .mcpb bundle with an embedded Python 3.13 runtime' },
+        { status: 'done', text: 'Distribution: started with a self-contained .mcpb bundle (embedded Python 3.13 runtime) → switched to Claude Team organization MCP deployment' },
         { status: 'doing', text: 'In production use — last 30 days: 84 sessions · 4.1B tokens · active 21 of 30 days' },
       ],
       stack: [
         ['Server', 'Python 3.13, MCP (stdio)'],
         ['Integration', 'Gitea REST API (base64/sha/409)'],
-        ['Distribution', '.mcpb self-contained bundle'],
+        ['Distribution', 'Claude Team organization MCP deployment (initially a .mcpb bundle)'],
         ['Clients', 'Claude Desktop, Claude Code'],
       ],
     },
