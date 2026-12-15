@@ -57,7 +57,7 @@ export interface Project {
   slug: string
   status: ProjectStatus
   period: string
-  contribution: number
+  contribution?: number // 정량 근거 없으면 생략 (표시 안 함)
   ko: ProjectI18n
   en: ProjectI18n
   techStack: string[]
@@ -70,10 +70,9 @@ export const projects: Project[] = [
     slug: 'utarex-brain',
     status: 'live',
     period: '2026.07 – 2026.08',
-    contribution: 100,
     ko: {
       name: '사내 AX — Utarex Brain 지식베이스 + MCP 서버',
-      oneLiner: '팀 지식베이스(브레인) 구축부터 Claude 연동 MCP 서버까지, 사내 AI 전환(AX)을 단독 추진해 실사용 중',
+      oneLiner: '팀 지식베이스(브레인) 구축부터 Claude 연동 MCP 서버까지, 사내 AI 전환(AX)의 설계·구현을 맡아 실사용 중',
       org: '유타렉스',
       kpis: [
         { value: '26', label: 'tools' },
@@ -89,7 +88,8 @@ export const projects: Project[] = [
         '유타렉스 팀의 프로젝트 현황·의사결정·작업 로그가 여기저기 흩어져 있어, 팀원이 매번 문서를 직접 찾아 읽어야 했습니다. 업무에 AI를 실제로 녹이는 AX(AI 전환)를 목표로, 먼저 팀 지식을 한곳에 모으는 사내 브레인(Gitea 지식베이스)을 설계하고, Claude 안에서 대화만으로 이를 조회·기록할 수 있는 MCP 서버를 구축했습니다. 추가 SaaS 없이 Claude Team + Gitea 셀프호스팅만으로 운영합니다.',
       roles: [
         { status: 'done', text: '사내 브레인(Gitea 지식베이스) 구조 설계 — 프로젝트별 현황·도메인·의사결정·로그 + 7카테고리 템플릿, 회사 공통 컨벤션' },
-        { status: 'done', text: 'MCP 서버 단독 설계·구현 — 26개 tool (읽기/쓰기) 정의' },
+        { status: 'done', text: 'MCP 서버 설계·구현 — 26개 tool (읽기/쓰기) 정의' },
+        { status: 'done', text: '검증·개선은 팀원 1명과 함께 진행' },
         { status: 'done', text: 'PERSONA.md 단일 소스를 매 세션 라이브 로드 → 재배포 없이 규칙 갱신' },
         { status: 'done', text: 'OWNERS.md 권한 매트릭스 — success / requires_confirmation / denied 3-상태 판정' },
         { status: 'done', text: 'SHA-guarded 쓰기로 409 동시수정 충돌 감지' },
@@ -105,7 +105,7 @@ export const projects: Project[] = [
     },
     en: {
       name: 'In-house AX — Utarex Brain Knowledge Base + MCP Server',
-      oneLiner: "Solo-led the company's AI transformation (AX), from building the team knowledge base to an MCP server connecting it to Claude, in active use",
+      oneLiner: "Led the design and implementation of the company's AI transformation (AX), from building the team knowledge base to an MCP server connecting it to Claude, in active use",
       org: 'UTAREX',
       kpis: [
         { value: '26', label: 'tools' },
@@ -121,7 +121,8 @@ export const projects: Project[] = [
         "UTAREX's project status, decisions, and work logs were scattered, so teammates had to find and read documents by hand every time. Aiming for AX (AI transformation) that puts AI into everyday work, I first designed an in-house brain (a Gitea knowledge base) to gather team knowledge in one place, then built an MCP server that lets the team look up and update it just by chatting inside Claude. It runs on Claude Team + self-hosted Gitea with no additional SaaS.",
       roles: [
         { status: 'done', text: 'Designed the in-house brain (Gitea knowledge base) — per-project status, domains, decisions, and logs + 7-category template, company-wide conventions' },
-        { status: 'done', text: 'Solo design and implementation of the MCP server — 26 tools (read/write)' },
+        { status: 'done', text: 'Designed and implemented the MCP server — 26 tools (read/write)' },
+        { status: 'done', text: 'Validation and improvements done together with one teammate' },
         { status: 'done', text: 'Single-source PERSONA.md live-loaded every session → rules update without redeploy' },
         { status: 'done', text: 'OWNERS.md permission matrix — success / requires_confirmation / denied decisions' },
         { status: 'done', text: 'SHA-guarded writes detect 409 concurrent-edit conflicts' },

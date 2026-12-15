@@ -36,7 +36,7 @@ function mediaSummary(p: Project) {
 
 function meta(project: Project, lang: Lang, t: T) {
   const data = project[lang]
-  return [project.period, data.org, t('contribution', { n: project.contribution }), data.tag].filter(Boolean).join(' · ')
+  return [project.period, data.org, project.contribution != null && t('contribution', { n: project.contribution }), data.tag].filter(Boolean).join(' · ')
 }
 
 interface SrLabels {
