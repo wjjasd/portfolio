@@ -225,7 +225,7 @@ export const projects: Project[] = [
     ],
     links: [
       { label: { ko: '찰떡 테스트', en: 'Chalteok Tests' }, url: 'https://chalteok.com' },
-      { label: { ko: '4분 소개 영상', en: '4-min Intro Video (Korean)' }, url: 'https://youtu.be/4wsmv-hLIi0' },
+      { label: { ko: '4분 소개 영상', en: '4-min Intro Video (Korean)' }, url: 'https://youtu.be/7A3goLTEv7o' },
     ],
   },
   {

@@ -14,7 +14,7 @@ import { experiences, calcTotalMonths } from '@/data/experience'
 const FACTS = ['now', 'career', 'proof', 'impact', 'ops', 'cert'] as const
 const STORY = ['story1', 'story2', 'story3'] as const
 /** YouTube 일부공개 "개발자 양기정 소개 — 코딩 에이전트로 만들고 운영하기" (youtube-auto 생성기로 제작) */
-const INTRO_VIDEO_ID = '4wsmv-hLIi0'
+const INTRO_VIDEO_ID = '7A3goLTEv7o'
 
 const richTags = {
   b: (chunks: ReactNode) => <b>{chunks}</b>,
