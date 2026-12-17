@@ -14,7 +14,7 @@
       "career_k": "Career",
       "career_v": "<b>{years, plural, one {# yr} other {# yrs}} {months, plural, one {# mo} other {# mos}}</b> · Android · AOSP · Embedded · Web",
       "proof_k": "Field",
-      "proof_v": "Shipped <b>150 units to 60+ GS25 stores</b>",
+      "proof_v": "Piloted in <b>60+ GS25 stores</b> · <b>150 units</b> delivered to the lead agency",
       "impact_k": "Impact",
       "impact_v": "Data loss rate <muted>4.0%</muted> → <ok>0%</ok>",
       "ops_k": "Ops",

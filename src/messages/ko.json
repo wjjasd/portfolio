@@ -14,7 +14,7 @@
       "career_k": "경력",
       "career_v": "<b>{years}년 {months}개월</b> · Android · AOSP · 임베디드 · 웹",
       "proof_k": "실증",
-      "proof_v": "GS25 <b>60여 개 매장 · 150대</b> 납품",
+      "proof_v": "GS25 <b>60여 개 매장</b> 실증 · 주관기관 <b>150대</b> 납품",
       "impact_k": "개선",
       "impact_v": "데이터 누락률 <muted>4.0%</muted> → <ok>0%</ok>",
       "ops_k": "운영",

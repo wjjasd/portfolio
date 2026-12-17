@@ -2,7 +2,7 @@
 
 ## 한 줄 요약
 
-GS편의점 50개 매장 실증, 정부과제 납품 — AOSP 커스터마이징부터 Android 앱까지 단독 설계·구현한 IoT 통합 관제 솔루션
+GS편의점 60여 개 매장 실증, 정부과제 납품 — AOSP 커스터마이징부터 Android 앱까지 단독 설계·구현한 IoT 통합 관제 솔루션
 
 ## 기본 정보
 
@@ -43,7 +43,7 @@ GS편의점 50개 매장 실증, 정부과제 납품 — AOSP 커스터마이징
 | 에러→성공 복구율 | 37.1% | **100%** | +62.9%p |
 | 1일 평균 누락 건수 | 11.5건 | **0건** | 완전 해소 |
 
-- 납품 규모: 150대 / 수도권 약 60여 개 GS편의점 실증 완료
+- 실증: 수도권 GS편의점 약 60여 개 매장 설치 / 납품: 주관기관에 150대
 - 근거 자료: `regular_report_before_fix.png`, `regular_report_after_fix.png`, `regular_report_debug_report_01.png`, `regular_report_debug_report_02.png`, `regular_report_debug_report_03.png`
 
 ## 미디어
